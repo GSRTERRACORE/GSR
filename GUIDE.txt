@@ -1,0 +1,104 @@
+=====================================================================
+ GSR TERRACORE INFRA WEBSITE – HOW TO UPLOAD TO GITHUB AND GO LIVE
+=====================================================================
+
+WHAT YOU HAVE
+  gsr-terracore-website.zip   -> the full project (upload THIS to GitHub)
+  GSR-TerraCore-Infra-Company-Profile.pdf -> redesigned profile PDF
+  gsr-terracore-static-build.zip -> ready-built site (only for manual hosting)
+
+---------------------------------------------------------------------
+PART A – PUT THE PROJECT ON GITHUB (website, no command line)
+---------------------------------------------------------------------
+1. Unzip gsr-terracore-website.zip on your computer.
+   Open the folder  "site"  inside it. THIS folder's CONTENTS are your project
+   (you should see package.json, next.config.mjs, src, public, .github ...).
+   NOTE: ".github" is a hidden folder on some systems - make sure it is included.
+
+2. Go to https://github.com  ->  "+" (top right)  ->  New repository.
+   - Name: gsr-terracore-infra   (any name is fine)
+   - Public (GitHub Pages is free for public repos)
+   - Do NOT tick "Add a README". Click "Create repository".
+
+3. On the new empty repo page click "uploading an existing file".
+   Drag ALL the contents of the "site" folder into the page
+   (not the folder itself - its contents). Wait for upload, then
+   "Commit changes" to the main branch.
+   TIP: if drag-and-drop skips the hidden .github folder, use the command-line
+   method (Part B), which is more reliable.
+
+---------------------------------------------------------------------
+PART B – SAME THING WITH GIT (recommended, 2 minutes)
+---------------------------------------------------------------------
+  cd path/to/site
+  git init
+  git add -A
+  git commit -m "GSR TerraCore Infra website"
+  git branch -M main
+  git remote add origin https://github.com/<YOUR-USERNAME>/gsr-terracore-infra.git
+  git push -u origin main
+
+---------------------------------------------------------------------
+PART C – TURN ON GITHUB PAGES (one-time)
+---------------------------------------------------------------------
+1. In your repo: Settings -> Pages.
+2. Under "Build and deployment" set  Source = "GitHub Actions".
+3. Go to the "Actions" tab. The workflow "Deploy to GitHub Pages" runs
+   automatically on every push to main (or press "Run workflow").
+   Wait ~2 minutes for the green tick.
+4. Your site is live at:
+       https://<YOUR-USERNAME>.github.io/gsr-terracore-infra/
+   (the exact link also appears in the workflow run, under "deploy").
+
+If the workflow fails: open the failed run, read the red step, and send me the
+error text.
+
+---------------------------------------------------------------------
+PART D – CONTACT FORM (optional but recommended)
+---------------------------------------------------------------------
+Out of the box the form opens the visitor's email app addressed to
+info@terracoreinfra.com (it does not fake sending).
+To receive enquiries directly:
+1. Create a free form at https://formspree.io pointing to the company email.
+   Copy the form URL (looks like https://formspree.io/f/xxxxxxx).
+2. GitHub repo -> Settings -> Secrets and variables -> Actions -> "Variables"
+   tab -> New repository variable:
+       Name: FORM_ENDPOINT      Value: <your Formspree URL>
+3. Actions tab -> re-run the workflow. The form now sends directly.
+(This URL is public by design - never put passwords or secret keys here.)
+
+---------------------------------------------------------------------
+PART E – CUSTOM DOMAIN (optional)
+---------------------------------------------------------------------
+1. Repo -> Settings -> Pages -> Custom domain -> enter e.g. www.terracoreinfra.com
+   (only if the company owns this domain).
+2. At the domain registrar add:  CNAME  www  ->  <YOUR-USERNAME>.github.io
+3. Repo -> Settings -> Secrets and variables -> Actions -> Variables ->
+   New variable  CUSTOM_DOMAIN = www.terracoreinfra.com
+4. Re-run the workflow. Tick "Enforce HTTPS" when it becomes available.
+
+---------------------------------------------------------------------
+LOCAL DEVELOPMENT (needs Node.js 20 or 22)
+---------------------------------------------------------------------
+  npm install
+  npm run dev          -> http://localhost:3000
+  npm run build        -> creates the static site in the "out" folder
+  (To test as GitHub Pages would serve it:
+     NEXT_PUBLIC_BASE_PATH=/gsr-terracore-infra npm run build)
+
+---------------------------------------------------------------------
+EDITING CONTENT
+---------------------------------------------------------------------
+  All text, services, clients, work captions: src/content/company.ts
+  Photos: public/images/work/   (WebP; <name>.webp + <name>-sm.webp)
+  Logo: public/images/brand/gsr-logo.png
+  Colours: tailwind.config.ts      Fonts: src/app/*.ttf
+  After editing on GitHub (pencil icon) and committing, the site redeploys
+  automatically.
+
+---------------------------------------------------------------------
+BEFORE GOING PUBLIC - PLEASE CONFIRM (details in SOURCE-EXTRACTION.md)
+---------------------------------------------------------------------
+  * (Phones and emails are now client-confirmed - see SOURCE-EXTRACTION.md)
+  * That terracoreinfra.com is the company's real domain
+=====================================================================

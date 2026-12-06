@@ -1,0 +1,118 @@
+{
+ "asphalt-team-checking": [
+  686,
+  368
+ ],
+ "basement-raft-work": [
+  988,
+  356
+ ],
+ "bitumen-sprayer-tanker": [
+  674,
+  368
+ ],
+ "boom-pump-transit-mixer": [
+  990,
+  356
+ ],
+ "bridge-structure-work": [
+  988,
+  346
+ ],
+ "crusher-plant-earth-work": [
+  666,
+  422
+ ],
+ "culvert-box-drain": [
+  666,
+  422
+ ],
+ "drain-concrete-pouring": [
+  666,
+  416
+ ],
+ "drain-concrete-transit-mixer": [
+  664,
+  422
+ ],
+ "drain-shuttering-sheet": [
+  666,
+  416
+ ],
+ "drain-shuttering-work": [
+  990,
+  360
+ ],
+ "drain-steel-culvert-work": [
+  988,
+  326
+ ],
+ "drain-steel-reinforcement": [
+  664,
+  416
+ ],
+ "high-rise-building-work": [
+  988,
+  344
+ ],
+ "highway-kerb-casting": [
+  990,
+  346
+ ],
+ "jcb-backhoe-loader": [
+  678,
+  368
+ ],
+ "manpower-helpers": [
+  878,
+  624
+ ],
+ "manpower-operators": [
+  934,
+  624
+ ],
+ "manpower-security-guard": [
+  888,
+  624
+ ],
+ "motor-grader-gsb-levelling": [
+  678,
+  368
+ ],
+ "operator-helper-team": [
+  1116,
+  460
+ ],
+ "pqc-road-concrete": [
+  990,
+  344
+ ],
+ "raft-foundation-steel-work": [
+  666,
+  416
+ ],
+ "re-wall-drain-shuttering": [
+  664,
+  416
+ ],
+ "re-wall-retaining-wall": [
+  686,
+  368
+ ],
+ "rmc-batching-plant": [
+  666,
+  416
+ ],
+ "slab-concrete-work": [
+  674,
+  368
+ ],
+ "slab-sariya-checking": [
+  688,
+  368
+ ],
+ "volvo-roller-hill-road": [
+  688,
+  368
+ ]
+}

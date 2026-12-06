@@ -1,0 +1,26 @@
+GSR TERRACORE INFRA - WINDOWS CMD BUILD
+
+Open CMD in this project folder (the folder containing package.json), then run:
+
+  npm ci
+  set NEXT_PUBLIC_BASE_PATH=/GSR
+  set NEXT_PUBLIC_SITE_URL=https://gsrterracore.github.io
+  npm run build
+
+The finished static website will be in the "out" folder.
+
+Before deploying, confirm these files exist:
+  dir out\index.html
+  dir out\_next
+  dir out\images\brand\gsr-logo.png
+
+For GitHub Pages:
+  1. Push the project files to the GSR repository's main branch.
+  2. In GitHub: Settings > Pages > Build and deployment > Source = GitHub Actions.
+  3. Open Actions and wait for "Deploy to GitHub Pages" to complete successfully.
+
+IMPORTANT:
+- This project is hosted at https://gsrterracore.github.io/GSR/, so /GSR is the required project-site base path.
+- Do not add an assetPrefix. Next.js basePath handles the app's _next assets.
+- Do not upload the "out" folder manually when using the included GitHub Actions workflow.
+- If you use a custom domain later, set the repository variable CUSTOM_DOMAIN; the workflow clears the base path automatically.
