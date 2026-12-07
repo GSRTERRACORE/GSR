@@ -52,6 +52,7 @@ export const nav = [
   { href: "/services/", label: "Services" },
   { href: "/projects/", label: "Projects" },
   { href: "/capabilities/", label: "Capabilities" },
+  { href: "/company-profile/", label: "Company Profile" },
   { href: "/contact/", label: "Contact" },
 ];
 
@@ -132,8 +133,8 @@ export const services: Service[] = [
     title: "Timber & Logging Operations",
     kicker: "Logging",
     summary: "Timber supply for construction and furniture, sustainably sourced wood products, and reliable logistics and timber transport.",
-    image: "crusher-plant-earth-work",
-    imageAlt: "Earth work and material yard",
+    image: "timber-logging",
+    imageAlt: "Timber logs stacked at a logging site with forestry machinery in the background.",
     groups: [
       { heading: "Timber", items: ["Quality timber supply for construction & furniture"] },
       { heading: "Wood supply", items: ["Sourced sustainable wood products"] },
