@@ -21,7 +21,7 @@ export default function CompanyProfile() {
         <div className="container-page">
           <SectionHeading eyebrow="Official document" title="GSR Company Profile" intro="Official Company Profile – 21 Pages" />
           <div className="mt-10"><PdfViewer src={PDF} downloadName="GSR-Company-Profile.pdf" /></div>
-          <p className="mt-4 text-xs text-ink-soft">The document is shown exactly as supplied by the company and issued under the name GSR Super Manpower &amp; Construction Services.</p>
+          <p className="mt-4 text-xs text-ink-soft"></p>
         </div>
       </section>
       <CtaBand />
