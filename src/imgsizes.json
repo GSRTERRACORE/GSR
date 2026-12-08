@@ -51,6 +51,74 @@
   664,
   416
  ],
+ "earthwork-excavator-trucks": [
+  226,
+  301
+ ],
+ "equip-dozer": [
+  654,
+  410
+ ],
+ "equip-jcb-backhoe": [
+  652,
+  437
+ ],
+ "equip-wheel-loader": [
+  649,
+  403
+ ],
+ "excavator-loading-tipper": [
+  223,
+  296
+ ],
+ "excavator-slope-cutting": [
+  229,
+  304
+ ],
+ "fleet-suv": [
+  175,
+  138
+ ],
+ "fleet-tata-truck-1": [
+  143,
+  146
+ ],
+ "fleet-tata-truck-2": [
+  131,
+  146
+ ],
+ "fleet-tata-truck-3": [
+  131,
+  146
+ ],
+ "fleet-tata-truck-4": [
+  124,
+  146
+ ],
+ "fleet-tata-truck-5": [
+  126,
+  141
+ ],
+ "fleet-tata-truck-6": [
+  145,
+  141
+ ],
+ "fleet-tata-truck-7": [
+  124,
+  141
+ ],
+ "fleet-tata-truck-8": [
+  130,
+  141
+ ],
+ "fleet-tata-truck-9": [
+  133,
+  138
+ ],
+ "fleet-tipper": [
+  197,
+  138
+ ],
  "high-rise-building-work": [
   988,
   344
@@ -75,6 +143,10 @@
   888,
   624
  ],
+ "motor-grader-earthwork": [
+  232,
+  301
+ ],
  "motor-grader-gsb-levelling": [
   678,
   368
@@ -82,6 +154,10 @@
  "operator-helper-team": [
   1116,
   460
+ ],
+ "pipeline-trench-laying": [
+  262,
+  230
  ],
  "pqc-road-concrete": [
   990,
@@ -103,6 +179,10 @@
   666,
   416
  ],
+ "road-roller-compaction": [
+  408,
+  316
+ ],
  "slab-concrete-work": [
   674,
   368
@@ -111,12 +191,12 @@
   688,
   368
  ],
- "volvo-roller-hill-road": [
-  688,
-  368
- ],
  "timber-logging": [
   886,
   346
+ ],
+ "volvo-roller-hill-road": [
+  688,
+  368
  ]
 }

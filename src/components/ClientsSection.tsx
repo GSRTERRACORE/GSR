@@ -1,4 +1,5 @@
-import { Building2, Hospital, HardHat, Users } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Building2, Hospital, HardHat, Users } from "lucide-react";
 import { clients } from "@/content/company";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./ui";
@@ -7,7 +8,7 @@ const sectorIcon: Record<string, typeof HardHat> = { "Road Construction": HardHa
 const span: Record<string, string> = { "Road Construction": "lg:col-span-7", "Manpower Supply": "lg:col-span-5", Hotels: "lg:col-span-6", Hospitals: "lg:col-span-6" };
 
 /** All organisations named in the company profile (profile-03 / profile-08), grouped by sector. Text only – no logos are implied. */
-export function ClientsSection({ eyebrow = "Clients & trusted partners", title = "Our valued clients & trusted partners", intro = "Building strong partnerships across industries." }: { eyebrow?: string; title?: string; intro?: string }) {
+export function ClientsSection({ eyebrow = "Clients & trusted partners", title = "Our valued clients & trusted partners", intro = "Building strong partnerships across industries.", showLink = true }: { eyebrow?: string; title?: string; intro?: string; showLink?: boolean }) {
   const total = clients.reduce((n, c) => n + c.names.length, 0);
   return (
     <section className="bg-ivory-100 py-20 sm:py-24" aria-labelledby="clients-heading">
@@ -35,6 +36,7 @@ export function ClientsSection({ eyebrow = "Clients & trusted partners", title =
             );
           })}
         </div>
+        {showLink && <div className="mt-10 text-center"><Link href="/clients/" className="btn btn-outline-dark">See all valued clients <ArrowRight size={16} aria-hidden /></Link></div>}
       </div>
     </section>
   );

@@ -56,7 +56,7 @@ function PdfPageCanvas({ doc, num, scale, width, height, root }: { doc: PdfDoc; 
   );
 }
 
-export function PdfViewer({ src, downloadName, totalLabel = "21" }: { src: string; downloadName: string; totalLabel?: string }) {
+export function PdfViewer({ src, downloadName, totalLabel = "10" }: { src: string; downloadName: string; totalLabel?: string }) {
   const url = asset(src);
   const workerUrl = asset("/pdfjs/pdf.worker.min.mjs");
   const shellRef = useRef<HTMLDivElement>(null);

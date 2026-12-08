@@ -21,7 +21,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-gold-500/30 bg-forest-900/95 backdrop-blur supports-[backdrop-filter]:bg-forest-900/90">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-gold-400 focus:px-4 focus:py-2 focus:text-forest-950">Skip to content</a>
-      <div className="container-page flex h-[4.5rem] items-center justify-between gap-6">
+      <div className="container-page flex h-[4.5rem] items-center justify-between gap-4 xl:gap-5">
         <Link href="/" className="flex shrink-0 items-center gap-3" aria-label="GSR TerraCore Infra – home">
           <LogoMark className="h-11 w-auto" />
           <Wordmark />
@@ -30,14 +30,14 @@ export function Header() {
         <nav aria-label="Primary" className="hidden items-center xl:flex">
           {nav.map((n) => (
             <Link key={n.href} href={n.href} aria-current={isActive(n.href) ? "page" : undefined}
-              className={`whitespace-nowrap px-2 py-2 text-sm xl:px-3 font-medium tracking-wide transition-colors ${isActive(n.href) ? "text-gold-400" : "text-ivory-100/85 hover:text-gold-300"}`}>
+              className={`whitespace-nowrap px-1.5 py-2 text-sm font-medium min-[1400px]:px-2 min-[1700px]:px-3 tracking-wide transition-colors ${isActive(n.href) ? "text-gold-400" : "text-ivory-100/85 hover:text-gold-300"}`}>
               {n.label}
             </Link>
           ))}
         </nav>
 
         <div className="hidden items-center gap-4 xl:flex">
-          <div className="hidden items-center gap-2 text-ivory-100/85 2xl:flex"><Phone size={15} aria-hidden />
+          <div className="hidden items-center gap-2 text-ivory-100/85 min-[1700px]:flex"><Phone size={15} aria-hidden />
             <span className="flex flex-col text-xs leading-tight">{company.phones.map((p) => <a key={p.tel} href={`tel:${p.tel}`} className="whitespace-nowrap hover:text-gold-300">{p.display}</a>)}</span></div>
           <Link href="/contact/" className="btn btn-gold whitespace-nowrap">Request a Quote</Link>
         </div>

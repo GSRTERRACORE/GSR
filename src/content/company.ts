@@ -52,6 +52,7 @@ export const nav = [
   { href: "/services/", label: "Services" },
   { href: "/projects/", label: "Projects" },
   { href: "/capabilities/", label: "Capabilities" },
+  { href: "/clients/", label: "Clients" },
   { href: "/company-profile/", label: "Company Profile" },
   { href: "/contact/", label: "Contact" },
 ];
@@ -223,7 +224,7 @@ export const manpowerTerms = [
 
 export type WorkItem = { id: string; title: string; caption?: string; category: string };
 
-export const workCategories = ["All", "Road Work", "Highway & Bridge", "Building & Structure", "Drain & Civil", "Plants & Earth Work"] as const;
+export const workCategories = ["All", "Road Work", "Highway & Bridge", "Building & Structure", "Drain & Civil", "Plants & Earth Work", "Earthwork & Excavation"] as const;
 
 export const work: WorkItem[] = [
   { id: "asphalt-team-checking", title: "Bitumen / Asphalt Work", caption: "Team checking on the asphalt road", category: "Road Work" },
@@ -251,10 +252,123 @@ export const work: WorkItem[] = [
   { id: "boom-pump-transit-mixer", title: "Boom Pump + Transit Mixer", category: "Plants & Earth Work" },
   { id: "rmc-batching-plant", title: "RMC Batching Plant", category: "Plants & Earth Work" },
   { id: "crusher-plant-earth-work", title: "Crusher Plant & Earth Work", category: "Plants & Earth Work" },
+  // Added from the client's "new pis" supplied photographs (cropped from the collage pages).
+  { id: "earthwork-excavator-trucks", title: "Earthwork with Excavator & Tippers", caption: "Excavator and tippers working on a levelled earthwork site", category: "Earthwork & Excavation" },
+  { id: "excavator-slope-cutting", title: "Excavator – Slope Cutting", caption: "Excavator cutting an earth slope", category: "Earthwork & Excavation" },
+  { id: "excavator-loading-tipper", title: "Excavator Loading Tipper", caption: "Excavator loading soil into a tipper truck", category: "Earthwork & Excavation" },
+  { id: "motor-grader-earthwork", title: "Motor Grader – Earthwork Levelling", caption: "Motor grader levelling an earthwork surface", category: "Earthwork & Excavation" },
+  { id: "pipeline-trench-laying", title: "Pipeline Trench Work", caption: "Large pipe laid in an excavated trench", category: "Earthwork & Excavation" },
+  { id: "road-roller-compaction", title: "Road Roller Compaction", caption: "Rollers compacting a road formation", category: "Road Work" },
 ];
 
 export const capabilityGroups = [
   { title: "Road & compaction equipment seen in our work", items: ["Volvo roller – hill road compaction", "Motor grader – GSB levelling", "Bitumen sprayer tanker", "JCB backhoe loader"] },
   { title: "Concrete & plant operations", items: ["Transit mixer", "Boom pump", "RMC batching plant", "Crusher plant"] },
   { title: "Structural work", items: ["Raft foundation & basement raft", "RCC drain, culvert & box drain", "Bridge structure", "High-rise building – slab, steel & shuttering"] },
+];
+
+
+/* ------------------------------------------------------------------------------------------
+ * Content transcribed from the client's supplied "new pis" images (December 2026).
+ * Names, quantities and values are kept as printed in the source. Items flagged "verify" in
+ * the hand-over notes are marked here with comments.
+ * ---------------------------------------------------------------------------------------- */
+
+/** "Major Principal Companies" (capable.jpeg) – "associated since its incorporation and listed with 'A' class category". */
+export const principalCompanies = [
+  "Ghaziabad Development Authority",
+  "Noida Development Authority",
+  "Greater Noida Development Authority",
+  "Uttar Pradesh Power Corporation",
+  "Public Works Department, Uttar Pradesh",
+  "Indraprastha Power Generation Co. Ltd.",
+  "Delhi Development Authority (North Division)",
+  "ITD–ITD CEM JV, DMRC Project CC-32, New Delhi",
+  "FEMC Pratibha–JV, DMRC Project CC-23, New Delhi",
+  "J. Kumar Infraprojects Ltd., Project CC-24, New Delhi",
+  "Indian Tourism Development Corporation",
+  "Zuberi Engineering Company / Rural Water Supply Projects Nilgiri block of Balasore distt. Odisha",
+];
+
+/** "Key Personel" (capable2.jpeg / capable3.jpeg – identical page supplied twice). */
+export const keyPersonnel = [
+  { role: "General Manager (Civil)", qty: "1 No" },
+  { role: "Project Manager (Civil)", qty: "2 Nos" },
+  { role: "Site Engineers (Civil)", qty: "3 Nos" },
+  { role: "Site Engineers (Electrician)", qty: "2 Nos" },
+  { role: "Mechanical Engineers", qty: "1 No" },
+  { role: "Site Supervisors (Civil)", qty: "5 Nos" },
+  { role: "Civil Foreman", qty: "5 Nos" },
+  { role: "Excavator Operator", qty: "16 Nos" },
+  { role: "Store Keeper", qty: "3 Nos" },
+  { role: "Accountant", qty: "2 Nos" },
+  { role: "Computer operator", qty: "1 Nos" },
+  { role: "Security Guard", qty: "4 Nos" },
+  { role: "Site Safety Supervisor", qty: "2 Nos" },
+];
+
+/** "Our Equipments" (capabele3.jpeg). */
+export const equipmentList = [
+  { item: "Excavator (Volvo LC 240)", qty: "2 Nos" },
+  { item: "Excavator (L&T PC 200)", qty: "2 Nos" },
+  { item: "Excavator (Hyundai 210)", qty: "2 Nos" },
+  { item: "Excavator (JCB 205)", qty: "2 Nos" },
+  { item: "Drill Machine", qty: "2 Nos" },
+  { item: "Rock Breaker", qty: "4 Nos" },
+  { item: "Hyva (TATA 2518)", qty: "15 Nos" },
+  { item: "Hyva (MAN 2523)", qty: "5 Nos" },
+  { item: "Motor Graders", qty: "2 Nos" },
+  { item: "Dozer", qty: "2 Nos" },
+  { item: "Smooth Wheeled Roller 8 - 10 Ton", qty: "2 Nos" },
+  { item: "Water Tanker with Water Sprinkler", qty: "3 Nos" },
+  { item: "Paver Finisher with Electronic Sensor", qty: "1 Nos" },
+];
+
+/** Equipment photographs supplied on the capability pages. */
+export const equipmentPhotos = [
+  { id: "equip-wheel-loader", title: "Wheel loader", alt: "Yellow Volvo wheel loader with a toothed bucket" },
+  { id: "equip-jcb-backhoe", title: "JCB backhoe loader", alt: "Yellow JCB backhoe loader with front bucket and rear digging arm" },
+  { id: "equip-dozer", title: "Crawler dozer", alt: "Yellow crawler dozer with blade and GPS masts pushing soil" },
+];
+
+/** "Some glimpses of our assets" (capable4.jpeg) – 11 photographs. */
+export const fleetPhotos = [
+  { id: "fleet-tata-truck-1", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-2", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-3", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-4", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-5", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-6", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-7", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-8", alt: "White Tata truck, front view" },
+  { id: "fleet-tata-truck-9", alt: "White Tata truck, front view" },
+  { id: "fleet-suv", alt: "White SUV on a dirt track" },
+  { id: "fleet-tipper", alt: "White tipper truck at an earthwork site" },
+];
+
+export type MajorProject = { works: string; nature: string; value?: string; authority: string };
+
+/** "Major Projects Executed and Accomplished" (projects.jpeg / projects2.jpeg). Text kept as printed, including spelling. */
+export const projectsCompleted: MajorProject[] = [
+  { works: "Earth work at Khagadiya to Bhagalpur Bihar", nature: "Road", value: "15,400,000/-", authority: "Apco Infra TecH" },
+  { works: "Earth Work at Barelly Bypass", nature: "Road", value: "14,500,000/-", authority: "Apco Infra TecH" },
+  { works: "Mining & Crushing Project At Nangal Rajasthan", nature: "Mining and Crushing", authority: "Captive Work" },
+  { works: "Rock and Soil Excavation and Backfall", nature: "Metro Station", value: "3,38,62,180/-", authority: "DMRC CC-32 PROJECT" },
+  { works: "Rock and Soil Excavation and Backfall", nature: "Metro Station", value: "4,16,23,000/-", authority: "DMRC CC-32 SHANKAR VIHAR" },
+  { works: "Soil Excavation and Backfall", nature: "Metro Station", value: "4,27,00,000/-", authority: "DMRC CC-32 CANTT. AREA" },
+  { works: "Construction of Bridge", nature: "Bridge", value: "1,02,30,570/-", authority: "PWD" },
+  { works: "Widening & strengthnning of road no. 13,26,27 at Indirapuram", nature: "Road", value: "45,802,760/-", authority: "GDA" },
+  { works: "Widening & strengthnning of road no. 12,PART-II Indirapuram", nature: "Road", value: "42,526,376/-", authority: "GDA" },
+  { works: "D/o Sector-151 C/o 45.00 M Wide Perpherial Between Sector 151 & Yamuna Pust(Noida)", nature: "Road", value: "77,372,589/-", authority: "NOIDA" },
+  { works: "M/o Road (Repair of central Verge & cleaning of parties in Internal Sector-82 ) Noida", nature: "Road", value: "4,747,352/-", authority: "NOIDA" },
+  { works: "Sec-105&10B Strengthnning Of road (c/o one 30 mm wide road In sec-105 & one2.4 mm wide Road in Sec-108 with drain & culvert) Noida", nature: "Road", value: "31,580,036/-", authority: "NOIDA" },
+  { works: "Rock & Soil Excavation and Backfall", nature: "Metro Station", value: "6,89,00,000/-", authority: "DMRC CC-24 PROJECT" },
+];
+
+/** "Major Projects Work in Progress" (projects2.jpeg) – the source column header here is "Company" rather than "Authority". */
+export const projectsOngoing: MajorProject[] = [
+  { works: "Rampur to Rudrapur", nature: "Road / Highway", value: "3,59,35,292/-", authority: "Sadvhav Highways" },
+  { works: "Rudrapur to Kathgodam", nature: "Road/ Highway", value: "1,53,04,095/-", authority: "Aps Infra Engineer" },
+  { works: "Katima Byepass", nature: "Road work", authority: "Aps Infra Engineer" },
+  { works: "Chamba (New Tehri)", nature: "All Weather Road", authority: "Dharmraj Const." },
 ];
